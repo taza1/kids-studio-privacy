@@ -1,0 +1,30 @@
+{
+  "name": "StarBeat Idol: K-Pop Rhythm Math & Lyric Lab",
+  "short_name": "StarBeat",
+  "description": "100% offline, ad-free rhythm game for ages 7-12. Hit the beat, solve the drop, earn every outfit by learning.",
+  "start_url": "/kids-studio-privacy/play/starbeat/",
+  "display": "standalone",
+  "background_color": "#1F183B",
+  "theme_color": "#1F183B",
+  "icons": [
+    {
+      "src": "/kids-studio-privacy/play/starbeat/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/kids-studio-privacy/play/starbeat/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/kids-studio-privacy/play/starbeat/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "scope": "/kids-studio-privacy/play/starbeat/"
+}
