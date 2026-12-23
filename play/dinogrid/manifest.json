@@ -2,6 +2,13 @@
   "name": "DinoGrid Rangers: Fossil Dig Coordinates & Scale",
   "short_name": "DinoGrid",
   "description": "100% offline, zero-tracking STEM paleontology math game for ages 6-10.",
+  "id": "/kids-studio-privacy/play/dinogrid/",
+  "lang": "en",
+  "categories": [
+    "education",
+    "games",
+    "kids"
+  ],
   "start_url": "/kids-studio-privacy/play/dinogrid/",
   "display": "standalone",
   "background_color": "#F4EBD0",

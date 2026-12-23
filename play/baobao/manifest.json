@@ -2,6 +2,13 @@
   "name": "BaoBao Bistro: Bilingual Kitchen & Character Craft",
   "short_name": "BaoBao Bistro",
   "description": "100% offline, ad-free cooking-and-words game for ages 4-9. Run a street-food stand in Mandarin or Spanish with Chef Bao.",
+  "id": "/kids-studio-privacy/play/baobao/",
+  "lang": "en",
+  "categories": [
+    "education",
+    "games",
+    "kids"
+  ],
   "start_url": "/kids-studio-privacy/play/baobao/",
   "display": "standalone",
   "background_color": "#FFF8EC",
