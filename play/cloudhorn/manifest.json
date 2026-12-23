@@ -2,6 +2,13 @@
   "name": "CloudHorn Apothecary: Unicorn Potion Math & Spell-Phonics",
   "short_name": "CloudHorn",
   "description": "100% offline, ad-free magical unicorn number bonds, fractions, and phonics spells for ages 4-8.",
+  "id": "/kids-studio-privacy/play/cloudhorn/",
+  "lang": "en",
+  "categories": [
+    "education",
+    "games",
+    "kids"
+  ],
   "start_url": "/kids-studio-privacy/play/cloudhorn/",
   "display": "standalone",
   "background_color": "#FAF3FF",

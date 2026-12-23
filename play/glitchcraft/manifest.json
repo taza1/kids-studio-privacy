@@ -2,6 +2,13 @@
   "name": "GlitchCraft: Robot Logic & Math Debugger",
   "short_name": "GlitchCraft",
   "description": "100% offline, ad-free math debugging workshop for ages 8-12. Find the robot's bug, fix the circuit, launch the contraption.",
+  "id": "/kids-studio-privacy/play/glitchcraft/",
+  "lang": "en",
+  "categories": [
+    "education",
+    "games",
+    "kids"
+  ],
   "start_url": "/kids-studio-privacy/play/glitchcraft/",
   "display": "standalone",
   "background_color": "#131B2E",

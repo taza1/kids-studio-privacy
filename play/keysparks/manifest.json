@@ -2,6 +2,13 @@
   "name": "KeySparks: Cozy Phonics & Finger-Flight",
   "short_name": "KeySparks",
   "description": "100% offline, ad-free Orton-Gillingham phonics and touch-typing treehouse for ages 6-11.",
+  "id": "/kids-studio-privacy/play/keysparks/",
+  "lang": "en",
+  "categories": [
+    "education",
+    "games",
+    "kids"
+  ],
   "start_url": "/kids-studio-privacy/play/keysparks/",
   "display": "standalone",
   "background_color": "#FAF3E3",
